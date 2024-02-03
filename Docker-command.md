@@ -1,4 +1,7 @@
+## Enter Conatainer command
+`docker compose exec rails /bin/bash`
 
+## Docker command Options
 オプション名 | 効果
 -- | --
 --force | 生成ファイルと同名のファイルが存在する場合は上書きする
