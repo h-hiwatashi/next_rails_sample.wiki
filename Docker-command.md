@@ -1,5 +1,9 @@
+## まずすること
+`docker compose up -d`
+
 ## Enter Conatainer command
 `docker compose exec rails /bin/bash`
+`docker compose next rails /bin/bash`
 
 ## Docker command Options
 オプション名 | 効果
