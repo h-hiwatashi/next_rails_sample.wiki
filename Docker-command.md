@@ -1,7 +1,9 @@
-## まずすること
-* `docker compose up -d`
-* `docker compose up`
-**  コンテナをバックグラウンドで起動* 
+## Start container
+`docker compose up -d`
+
+`docker compose up`
+
+コンテナをバックグラウンドで起動
 
 ## Enter Conatainer command
 1. `docker compose exec rails /bin/bash`
